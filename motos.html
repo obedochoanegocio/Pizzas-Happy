@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&display=swap">
+<title>Pizzas Happy – Vendedores en moto</title>
+<style>
+:root{--bg:#060a1c;--card:#0c1333;--ink:#e6f6ff;--yel:#00e5ff;--red:#9b5cff;--grn:#2dffb4;--mut:#9fb7d9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#060a1c;--card:#0c1333}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Rajdhani,"Trebuchet MS",Verdana,sans-serif;font-weight:500}
+main{max-width:440px;margin:0 auto;padding:20px 16px 100px;display:flex;flex-direction:column;gap:14px}
+.top{text-align:center}
+h1{margin:0;font-size:1.5rem;color:var(--yel);text-shadow:0 0 8px var(--yel),0 0 22px var(--yel);line-height:1.3}
+.tag{color:var(--mut);margin-top:6px}
+h2{margin:8px 0 0;font-size:1.05rem;color:var(--yel);text-align:center;text-shadow:0 0 10px var(--yel)}
+.card{background:var(--card);border:2px solid #24407a;border-radius:16px;padding:14px;font-size:.95rem;line-height:1.55}
+.card ul{margin:6px 0 0;padding-left:20px}
+.card li{margin:4px 0}
+.big{background:var(--card);border:3px solid var(--yel);border-radius:20px;padding:16px;text-align:center}
+.big .p{font-size:3rem;font-weight:900;color:var(--grn);line-height:1.1}
+.big small{color:var(--mut)}
+.lvl{background:var(--card);border:2px solid var(--yel);border-radius:18px;padding:14px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}
+.lvl .ic{font-size:2.2rem;grid-row:span 3}
+.lvl b{font-size:1.15rem;color:var(--yel)}
+.lvl .g{font-size:1.6rem;font-weight:900;color:var(--grn)}
+.lvl small{color:var(--mut)}
+.lvl.top{border-color:var(--grn);background:#08302f}
+.hint{color:var(--mut);font-size:.95rem;text-align:center}
+h1,h2,.big .p,.lvl b,.lvl .g,.slot,.wa a{font-family:Orbitron,"Segoe UI",Verdana,sans-serif}
+.big .p{font-size:1.9rem;text-shadow:0 0 12px var(--grn)}
+.lvl .g{font-size:1.05rem;text-shadow:0 0 8px var(--grn)}
+.lvl b{font-size:1rem}
+.slot{font-size:.8rem}
+.card{font-size:1.1rem}
+.card,.lvl,.big,.slot{box-shadow:0 0 14px rgba(0,229,255,.28)}
+.wa a{font-size:.95rem;box-shadow:0 0 18px var(--grn)}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.slot{background:var(--card);border:2px solid #24407a;border-radius:14px;padding:12px 4px;text-align:center;font-weight:bold;font-size:.95rem}
+.slot span{display:block;font-size:1.5rem}
+.wa{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,var(--bg) 35%)}
+.wa a{display:block;max-width:408px;margin:0 auto;text-align:center;background:var(--grn);color:#062b12;font-weight:900;font-size:1.15rem;padding:15px;border-radius:50px;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1>Vende en moto 🏍️<br>y gana por cada caja</h1>
+    <div class="tag">Pizzas Happy · Me hace feliz</div>
+  </div>
+
+  <div class="big">
+    <small>Cada caja lleva 2 pizzas medianas de pepperoni 🍕🍕</small>
+    <div style="font-size:1.1rem;margin-top:6px">Se vende a <b>$200</b></div>
+    <div class="p">Ganas $40</div>
+    <small>por cada caja que vendas</small>
+  </div>
+
+  <h2>Cómo funciona</h2>
+  <div class="card">
+    <ul>
+      <li>1️⃣ Te damos las cajas</li>
+      <li>2️⃣ Sales a las colonias y ofreces casa por casa</li>
+      <li>3️⃣ Cada caja vendida es comisión para ti</li>
+    </ul>
+  </div>
+
+  <h2>Sube de nivel y gana más</h2>
+  <div class="lvl"><div class="ic">🌱</div><b>Principiante</b><span class="g">5 cajas = $200</span><small>Unas 2 horas de venta</small></div>
+  <div class="lvl"><div class="ic">🔥</div><b>Intermedio</b><span class="g">10 cajas = $400</span><small>Unas 4 horas de venta</small></div>
+  <div class="lvl top"><div class="ic">🏆</div><b>Experto</b><span class="g">20 cajas = $800</span><small>Unas 8 horas de venta</small></div>
+  <div class="hint">Ganancia si vendes todas las cajas. Subes de nivel conforme aprendes.</div>
+
+  <h2>Horarios de venta</h2>
+  <div class="slots">
+    <div class="slot"><span>🌅</span>8 am<br>a 12</div>
+    <div class="slot"><span>☀️</span>12 pm<br>a 4</div>
+    <div class="slot"><span>🌇</span>4 pm<br>a 8</div>
+  </div>
+  <div class="hint">Según cuánto vendas, te decimos qué horario llevarás.</div>
+
+  <h2>Requisitos</h2>
+  <div class="card">
+    <ul>
+      <li>🏍️ Moto propia con papeles</li>
+      <li>🪪 Licencia de moto</li>
+      <li>Identificación oficial (INE)</li>
+      <li>Comprobante de domicilio</li>
+      <li>📱 Teléfono para estar en contacto con la pizzería</li>
+    </ul>
+  </div>
+</main>
+
+<div class="wa">
+  <a href="https://wa.me/525646766380?text=Hola%2C%20quiero%20ser%20vendedor%20en%20moto%20de%20Pizzas%20Happy">📲 Quiero ser vendedor en moto</a>
+</div>
+</body>
+</html>

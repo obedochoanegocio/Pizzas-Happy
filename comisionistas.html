@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pizzas Happy – Comisionistas</title>
+<style>
+:root{--bg:#1a0f0a;--card:#2a1710;--ink:#fff7e6;--yel:#ffd21f;--red:#e5251b;--grn:#25d366;--mut:#e8cfae;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1a0f0a;--card:#2a1710}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Trebuchet MS",Verdana,sans-serif}
+main{max-width:440px;margin:0 auto;padding:20px 16px 100px;display:flex;flex-direction:column;gap:14px}
+.top{text-align:center}
+h1{margin:0;font-size:2rem;color:var(--yel);text-shadow:3px 3px 0 var(--red);line-height:1.1}
+.tag{color:var(--mut);margin-top:6px}
+h2{margin:8px 0 0;font-size:1.3rem;color:var(--yel);text-align:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.box{border-radius:16px;padding:14px 10px;text-align:center;font-size:.9rem;line-height:1.4}
+.box .p{font-size:2.6rem;font-weight:900;line-height:1}
+.box.a{background:#12351f;border:2px solid var(--grn)}
+.box.a .p{color:var(--grn)}
+.box.b{background:#3a1410;border:2px solid var(--red)}
+.box.b .p{color:#ff6a5e}
+.card{background:var(--card);border:2px solid #5a3a2a;border-radius:16px;padding:14px;font-size:.95rem;line-height:1.55}
+.card ul{margin:6px 0 0;padding-left:20px}
+.card li{margin:4px 0}
+.hint{color:var(--mut);font-size:.82rem;text-align:center}
+table{width:100%;border-collapse:collapse;font-size:.88rem}
+th,td{padding:7px 4px;text-align:center;border-bottom:1px solid #5a3a2a}
+th{color:var(--yel);font-size:.78rem}
+td.g{color:var(--grn);font-weight:bold}
+label{display:block;font-size:.85rem;color:var(--mut);margin:8px 0 4px}
+select,input{width:100%;font-size:1.1rem;padding:10px;border-radius:12px;border:2px solid var(--yel);background:#1a0f0a;color:var(--ink)}
+.res{margin-top:12px;background:#12351f;border:2px solid var(--grn);border-radius:14px;padding:12px;text-align:center}
+.res b{font-size:2rem;color:var(--grn);display:block}
+.wa{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:linear-gradient(transparent,var(--bg) 35%)}
+.wa a{display:block;max-width:408px;margin:0 auto;text-align:center;background:var(--grn);color:#062b12;font-weight:900;font-size:1.15rem;padding:15px;border-radius:50px;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1>Vende Pizzas Happy 🍕<br>y gana tú</h1>
+    <div class="tag">Ganas porque ganas</div>
+  </div>
+
+  <div class="card" style="text-align:center">Nosotros te damos la pizza grande a un precio especial y <b>tú decides a cuánto venderla</b>: por rebanada o entera.</div>
+
+  <h2>Elige cómo quieres trabajar</h2>
+  <div class="pair">
+    <div class="box a"><div class="p">$95</div><b>Sin remanentes</b><br>No devuelves sobrantes. Tú eliges sabor (los 4), cantidad y en cuántas rebanadas. Mínimo 5 pizzas.</div>
+    <div class="box b"><div class="p">$114</div><b>Con remanentes</b><br>Puedes regresar los sobrantes del día. Nosotros definimos cuántas, sabor y rebanadas.</div>
+  </div>
+
+  <h2>Qué te damos</h2>
+  <div class="card">
+    <ul>
+      <li>🚚 Entrega a domicilio sin costo en toda la ciudad, a tiempo para tu hora de venta</li>
+      <li>🍽️ Desechables: platos y servilletas</li>
+      <li>🌶️ 4 salsas topin: búfalo, catsup, ranch abanero y cheddar jalapeño</li>
+      <li>🧰 Utensilios: yelera, pinzas y aplicadores de salsa</li>
+    </ul>
+  </div>
+
+  <h2>¿Cuánto puedes ganar?</h2>
+  <div class="card">
+    <div class="hint" style="margin-bottom:6px">Ganancia por pizza si vendes todas las rebanadas</div>
+    <table>
+      <tr><th>Ejemplo</th><th>Venta</th><th>Sin rem. $95</th><th>Con rem. $114</th></tr>
+      <tr><td>6 rebanadas a $30</td><td>$180</td><td class="g">$85</td><td class="g">$66</td></tr>
+      <tr><td>8 rebanadas a $25</td><td>$200</td><td class="g">$105</td><td class="g">$86</td></tr>
+      <tr><td>8 rebanadas a $20</td><td>$160</td><td class="g">$65</td><td class="g">$46</td></tr>
+    </table>
+    <div class="hint" style="margin-top:8px">En prepas y secundarias la rebanada de $30 funciona bien. En primarias conviene más barata.</div>
+  </div>
+
+  <h2>Calcula tu ganancia</h2>
+  <div class="card">
+    <label for="tp">¿Cómo trabajas?</label>
+    <select id="tp"><option value="95">Sin remanentes ($95)</option><option value="114">Con remanentes ($114)</option></select>
+    <label for="rb">Rebanadas por pizza</label>
+    <select id="rb"><option>6</option><option>8</option></select>
+    <label for="pr">Precio por rebanada ($)</label>
+    <input id="pr" type="number" inputmode="numeric" value="30" min="1">
+    <div class="res">Ganas por pizza<b id="out">$85</b><span id="det" class="hint"></span></div>
+  </div>
+
+  <h2>Requisitos</h2>
+  <div class="card">
+    <ul>
+      <li>Ser mayor de 18 años</li>
+      <li>Identificación oficial (INE)</li>
+      <li>Comprobante de domicilio</li>
+      <li>Tener un lugar o ruta donde vender (local, escuela, puesto, etc.)</li>
+      <li>Tener WhatsApp para coordinar pedidos y entregas</li>
+      <li>Cuidar la higiene: manos limpias y pizza bien tapada y conservada</li>
+      <li>Ser puntual y responsable con tus pagos</li>
+    </ul>
+  </div>
+
+  <h2>Reglas del juego</h2>
+  <div class="card">
+    <ul>
+      <li>💵 <b>El pago es al entregarte las pizzas</b></li>
+      <li>🔄 Con remanentes: los sobrantes se devuelven <b>un día después</b></li>
+      <li>📦 Los sobrantes deben estar en buen estado: sin romper ni morder, bien guardados en su caja</li>
+      <li>5️⃣ Sin remanentes: mínimo <b>5 pizzas</b></li>
+      <li>🍕 Con remanentes: nosotros decidimos cuántas pizzas te mandamos</li>
+    </ul>
+  </div>
+</main>
+
+<div class="wa">
+  <a href="https://wa.me/525646766380?text=Hola%2C%20quiero%20aplicar%20como%20comisionista%20de%20Pizzas%20Happy">📲 Aplica como comisionista ya</a>
+</div>
+
+<script>
+function calc(){
+  var c=+document.getElementById('tp').value,r=+document.getElementById('rb').value,p=+document.getElementById('pr').value||0;
+  var v=r*p,g=v-c;
+  document.getElementById('out').textContent=(g<0?'-':'')+'$'+Math.abs(g);
+  document.getElementById('det').textContent=r+' × $'+p+' = $'+v+' de venta, menos $'+c;
+}
+['tp','rb','pr'].forEach(function(i){document.getElementById(i).addEventListener('input',calc)});
+calc();
+</script>
+</body>
+</html>
